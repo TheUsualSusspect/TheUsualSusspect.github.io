@@ -70,6 +70,17 @@ a { color: inherit; }
 .project-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 46px; margin-top: 34px; }
 .checklist { padding-left: 1.25rem; }
 .checklist li { margin-bottom: 10px; }
+.milestone { margin-top: 42px; padding: 30px; color: var(--text); background: var(--panel); border: 1px solid var(--border); border-radius: 16px; box-shadow: 0 18px 48px rgba(20,32,51,.14); }
+.milestone h3 { margin: 0 0 14px; font-size: clamp(1.65rem, 3vw, 2.25rem); }
+.milestone h4 { margin: 24px 0 10px; color: var(--accent); }
+.milestone-summary, .milestone .checklist, .technology-list { color: var(--muted); }
+.milestone-grid { display: grid; grid-template-columns: 1.35fr .85fr; gap: 38px; }
+.compact-list { margin-bottom: 0; }
+.test-results { margin: 0; }
+.test-results div { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--border); }
+.test-results dt { font-weight: 800; }
+.test-results dd { margin: 0; color: var(--muted); text-align: right; }
+.technology-list { overflow-wrap: anywhere; }
 .notice { margin-top: 34px; border-left: 5px solid var(--accent-strong); background: #e7f8f5; padding: 18px 20px; border-radius: 8px; }
 .timeline { border-left: 3px solid #b9c8d6; margin-left: 8px; padding-left: 30px; }
 .timeline article { position: relative; padding: 0 0 32px; }
@@ -81,7 +92,7 @@ a { color: inherit; }
 .footer p { margin: 4px 0; }
 .fine-print { font-size: .82rem; }
 @media (max-width: 820px) {
-  .hero-grid, .project-grid { grid-template-columns: 1fr; }
+  .hero-grid, .project-grid, .milestone-grid { grid-template-columns: 1fr; }
   .cards { grid-template-columns: 1fr; }
   .nav { align-items: flex-start; padding: 18px 0; }
   .nav-links { gap: 12px; justify-content: flex-end; }
@@ -90,4 +101,5 @@ a { color: inherit; }
   .nav-links { display: none; }
   .container { width: min(100% - 28px, var(--max)); }
   .hero { padding-top: 68px; }
+  .milestone { padding: 22px; }
 }
